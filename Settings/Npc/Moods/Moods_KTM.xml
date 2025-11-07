@@ -1,0 +1,33 @@
+<MoodDefs><List>
+	
+	<Mood Name="Mood_camthayphankhich">
+		<DisplayName>Cảm thấy phấn khích</DisplayName>
+		<Desc>Dạo chơi ngoại vi Mộ kiếm, vậy mà lại nhặt được bảo... phiêu phiêu... quả là ông trời ưu ái ta!</Desc>
+		<StoryDesc>Thu được bảo mà vô pháp tự kiềm chế</StoryDesc>
+		<MaxStack>3</MaxStack>
+		<StackRatio>0.4</StackRatio>
+		<Value>75</Value>
+		<Duration>3</Duration>
+	</Mood>
+	
+	<Mood Name="Mood_duaconsophan">
+		<DisplayName>Đứa con số phận</DisplayName>
+		<Desc>Lịch luyện hạch tâm Mộ kiếm có đại thu hoạch... phiêu phiêu... ta muốn đăng tiên!</Desc>
+		<StoryDesc>Thu được bảo vật mà vô pháp tự kiềm chế</StoryDesc>
+		<MaxStack>3</MaxStack>
+		<StackRatio>0.4</StackRatio>
+		<Value>150</Value>
+		<Duration>9</Duration>
+	</Mood>
+	
+	<Mood Name="Mood_dakichtramtrong">
+		<DisplayName>Đả kích trầm trọng</DisplayName>
+		<Desc>Lịch luyện hạch tâm Mộ kiếm chịu lấy trọng thương... zzz... đừng lại gần ta!</Desc>
+		<StoryDesc>Từ Mộ kiếm hạch tâm nhận lấy trọng thương mà nảy sinh tâm ma</StoryDesc>
+		<MaxStack>3</MaxStack>
+		<StackRatio>0.4</StackRatio>
+		<Value>-150</Value>
+		<Duration>9</Duration>
+	</Mood>
+
+</List></MoodDefs>

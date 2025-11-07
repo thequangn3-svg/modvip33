@@ -1,0 +1,125 @@
+﻿<Stories><List>	
+
+	<Story Name="Story_Exchange"  Parent="BaseFillingStory">
+		<DisplayName>Đổi Thưởng</DisplayName>
+		<Desc>Sở hữu điểm Tích Phân có thể tại đây trao đổi lấy những vật phẩm đặc biệt độc nhất vô nhị!</Desc>
+		<Selections>
+			<li>
+				<Display>Thần Khí</Display>
+				<OKResult>
+					me:TriggerStory("Story_Shop_Weapon");
+				</OKResult>
+			</li>
+			<li>
+				<Display>Rời đi</Display> 
+				<OKResult>
+					me:AddMsg("[NAME] nghĩ nghĩ lại thấy do dự... quyết định rời đi.");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_Shop_Weapon"  Parent="BaseFillingStory">
+		<DisplayName>Gian Hàng Thần Khí</DisplayName>
+		<Desc>Đây là những thần khí đặc biệt với những hiệu quả, hiệu ứng độc nhất vô nhị! \n【cần 1500 điểm tích phân】</Desc>
+		<Selections>
+			<li>
+				<Display>Pháp Trượng 【Quang】</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 1500]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-1500);
+					me:AddMsg("Điểm tích phân bị giảm trừ 1500 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					me:DropAwardItem("Light_Sword",1,"",-1,1);
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Exchange");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Pháp Trượng 【Ám】</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 1500]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-1500);
+					me:AddMsg("Điểm tích phân bị giảm trừ 1500 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					me:DropAwardItem("Dark_Sword",1,"",-1,1);
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Exchange");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Pháp Trượng 【Phong】</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 1500]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-1500);
+					me:AddMsg("Điểm tích phân bị giảm trừ 1500 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					me:DropAwardItem("Wind_Sword",1,"",-1,1);
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Exchange");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Pháp Trượng 【Lôi】</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 1500]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-1500);
+					me:AddMsg("Điểm tích phân bị giảm trừ 1500 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					me:DropAwardItem("Thunder_Sword",1,"",-1,1);
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Exchange");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Pháp Trượng 【Tử】</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 1500]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-1500);
+					me:AddMsg("Điểm tích phân bị giảm trừ 1500 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					me:DropAwardItem("Soul_Sword",1,"",-1,1);
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Exchange");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Pháp Trượng 【Thủy】</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 1500]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-1500);
+					me:AddMsg("Điểm tích phân bị giảm trừ 1500 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					me:DropAwardItem("Water_Sword",1,"",-1,1);
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Exchange");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Back</Display> 
+				<OKResult>
+					me:TriggerStory("Story_Exchange");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

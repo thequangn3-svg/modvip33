@@ -1,0 +1,232 @@
+﻿<Stories><List>	
+
+	<Story Name="Story_Beauty"  Parent="BaseFillingStory">
+		<DisplayName>Dị Dung . Thẩm Mỹ</DisplayName>
+		<Desc>Cung cấp các hình thức thẩm mỹ thay đổi ngoại hình nhân vật!</Desc>
+		<Selections>
+			<li>
+				<Display>Xác định</Display> 
+				<OKResult>
+					GameMain:GetMod("_TKT"):SexOfYou()
+				</OKResult>
+			</li>
+			<li>
+				<Display>Rời đi</Display> 
+				<OKResult>
+					me:AddMsg("[NAME] nghĩ nghĩ lại thấy do dự... quyết định rời đi.");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_IsMale"  Parent="BaseFillingStory">
+		<DisplayName>Lựa Chọn Dịch Vụ</DisplayName>
+		<Desc>Lựa chọn một loại hình dịch vụ!</Desc>
+		<Selections>
+			<li>
+				<Display>Đổi Skin</Display> 
+				<OKResult>
+					me:TriggerStory("Story_OnChangeSkin");
+				</OKResult>
+			</li>
+			<li>
+				<Display>Tạo kiểu tóc</Display> 
+				<OKResult>
+					me:TriggerStory("Story_OnChangeHair");
+				</OKResult>
+			</li>
+			<li>
+				<Display>Tạo kiểu râu</Display>
+				<OKResult>
+					me:TriggerStory("Story_OnChangeBeard");
+				</OKResult>
+			</li>
+			<li>
+				<Display>Chuyển đổi giới tính</Display> 
+				<OKResult>
+					me:TriggerStory("Story_OnChangeSex");
+				</OKResult>
+			</li>
+			<li>
+				<Display>Rời đi</Display> 
+				<OKResult>
+					me:AddMsg("[NAME] nghĩ nghĩ lại thấy do dự... quyết định rời đi.");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_IsFemale"  Parent="BaseFillingStory">
+		<DisplayName>Lựa Chọn Dịch Vụ</DisplayName>
+		<Desc>Lựa chọn một loại hình dịch vụ!</Desc>
+		<Selections>
+			<li>
+				<Display>Đổi Skin</Display> 
+				<OKResult>
+					me:TriggerStory("Story_OnChangeSkin");
+				</OKResult>
+			</li>
+			<li>
+				<Display>Tạo kiểu tóc</Display> 
+				<OKResult>
+					me:TriggerStory("Story_OnChangeHair");
+				</OKResult>
+			</li>
+			<li>
+				<Display>Chuyển đổi giới tính</Display> 
+				<OKResult>
+					me:TriggerStory("Story_OnChangeSex");
+				</OKResult>
+			</li>
+			<li>
+				<Display>Rời đi</Display> 
+				<OKResult>
+					me:AddMsg("[NAME] nghĩ nghĩ lại thấy do dự... quyết định rời đi.");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_OnChangeSkin"  Parent="BaseFillingStory">
+		<DisplayName>Đổi Skin</DisplayName>
+		<Desc>Lựa chọn một loại Style! \n【cần 30 điểm tích phân】</Desc>
+		<Selections>
+			<li>
+				<Display>Nhân hình</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 30]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-30);
+					me:AddMsg("Điểm tích phân bị giảm trừ 30 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					GameMain:GetMod("_TKT"):SkinOfHuman()
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Beauty");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Anime</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 30]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-30);
+					me:AddMsg("Điểm tích phân bị giảm trừ 30 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					GameMain:GetMod("_TKT"):SkinOfAnime()
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Beauty");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Yêu thú</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 30]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-30);
+					me:AddMsg("Điểm tích phân bị giảm trừ 30 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					GameMain:GetMod("_TKT"):SkinOfAnimal()
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Beauty");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Back</Display> 
+				<OKResult>
+					me:TriggerStory("Story_Beauty");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_OnChangeHair"  Parent="BaseFillingStory">
+		<DisplayName>Tạo kiểu Tóc</DisplayName>
+		<Desc>[NAME] thấy mẫu tóc nào cũng đẹp, có nên quyết định đổi kiểu tóc không nhỉ? \n【cần 5 điểm tích phân】</Desc>
+		<Selections>
+			<li>
+				<Display>Xác định</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 5]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-5);
+					me:AddMsg("Điểm tích phân bị giảm trừ 5 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					GameMain:GetMod("_TKT"):OnChangeHair()
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Beauty");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Back</Display> 
+				<OKResult>
+					me:TriggerStory("Story_Beauty");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_OnChangeBeard"  Parent="BaseFillingStory">
+		<DisplayName>Tạo kiểu Râu</DisplayName>
+		<Desc>[NAME] đang suy nghĩ nên hay không nên cắt tỉa râu đây? \n【cần 5 điểm tích phân】</Desc>
+		<Selections>
+			<li>
+				<Display>Xác định</Display>
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 5]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-5);
+					me:AddMsg("Điểm tích phân bị giảm trừ 5 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					GameMain:GetMod("_TKT"):OnChangeBeard()
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Beauty");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Back</Display> 
+				<OKResult>
+					me:TriggerStory("Story_Beauty");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_OnChangeSex"  Parent="BaseFillingStory">
+		<DisplayName>Chuyển đổi Giới Tính</DisplayName>
+		<Desc>[NAME] cảm thấy tim đập nhanh mặt nóng rát, có nên hay không chuyển giới đâu này? \n【cần 50 điểm tích phân】</Desc>
+		<Selections>
+			<li>
+				<Display>Xác định</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 50]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-50);
+					me:AddMsg("Điểm tích phân bị giảm trừ 50 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					GameMain:GetMod("_TKT"):OnChangeSex()
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_Beauty");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Back</Display> 
+				<OKResult>
+					me:TriggerStory("Story_Beauty");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

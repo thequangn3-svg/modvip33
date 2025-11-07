@@ -1,0 +1,287 @@
+﻿<Stories><List>
+	<Story Name="Story_GatePoint"  Parent="BaseFillingStory">
+		<DisplayName>Truyền Tống Trận</DisplayName>
+		<Desc>Truyền tống trận truyền tống vào bí cảnh Thái cổ kiếm tiên mộ kiếm, truy cầu cơ duyên sở hữu Thần khí di sản! \n【Ngoại vi : cần 80 điểm tích phân】 \n【Hạch tâm : cần 200 điểm tích phân】</Desc>
+		<Selections>
+			<li>
+				<Display>Kiểm tra Tích phân</Display>
+				<OKResult><![CDATA[
+					me:AddMsg("Điểm tích phân : "..world:GetWorldFlag(983).." điểm");					
+					me:TriggerStory("Story_GatePoint");
+				]]></OKResult>
+			</li>
+			<li>
+				<Display>Truyền tống bí cảnh ngoại vi</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 80]]></Condition>
+				<OKResult><![CDATA[
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-80);
+					me:AddMsg("Điểm tích phân bị giảm trừ 80 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					me:TriggerStory("Story_MK_Outside");
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_GatePoint");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Truyền tống bí cảnh hạch tâm</Display> 
+				<Tip>Điểm tích phân</Tip> 
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 200]]></Condition>
+				<OKResult><![CDATA[
+					if me:IsDisciple() then
+						world:SetWorldFlag(983,world:GetWorldFlag(983)-200);
+						me:AddMsg("Điểm tích phân bị giảm trừ 200 điểm");
+						me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+						me:TriggerStory("Story_MK_Inside");
+					else
+						me:AddMsg("Hạch tâm khu vực cực kỳ nguy hiểm, không phải nơi phàm nhân có thể tiến nhập.");
+						me:TriggerStory("Story_GatePoint");
+					end
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_GatePoint");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Rời đi</Display> 
+				<OKResult>
+					me:AddMsg("[NAME] nghĩ nghĩ lại thấy do dự... quyết định rời đi.");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_MK_Outside" Parent="BaseFillingStory">
+		<DisplayName>Thái Cổ Kiếm Tiên Mộ Kiếm</DisplayName>
+		<Desc>Kiếm tiên mộ khắp nơi tồn tại các loại hiếm quý khoáng thạch, [NAME] thậm chí hoài nghi đây là kiếm tiên mộ hay vẫn là quặng tiên mộ.</Desc>
+		<ItemCache>
+			<li>
+				<ThingDef>Item_BrownRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.15</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_Marble</ThingDef>
+				<Count>10</Count>
+				<Rate>0.15</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_GrayRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.15</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_IronRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_DarksteelRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_SilverRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_CopperRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.1</Rate>
+			</li>
+		</ItemCache>
+		<Selections>
+			<li>
+				<Display>Không nghĩ nhiều như vậy, bắt đầu khai quật</Display>
+				<OKResult><![CDATA[	
+					local nR = (me:GetPhysique() + me:GetPerception() + me:GetCharisma() + me:GetIntelligence() + me:GetLuck())
+					local nY = me:RandomInt(35,70)
+					if me:GetLuck() >= 7 then
+						if nR >= nY then
+							me:AddMsg("[NAME] trong lúc khai quật phát hiện một cái toàn thân nham thạch cấu thành kiếm, rất lấy làm hiếu kỳ.");  
+							me:DropAwardItem("Item_MKStoneSword",1);
+							me:AddModifier("Modifier_KTM_Happy1", false);
+						else
+							me:AddMsg("[NAME] trong lúc khai quật phát hiện một cái toàn thân nham thạch cấu thành kiếm, thu tới tay vậy mà tại thạch kiếm như có cỗ trầm trọng phong tỏa không thể lay động. [NAME] vậy mà phải chịu lấy một điểm thương tổn, bất đắc dĩ đành dời chú ý sang những những tài liệu khoáng thạch xung quanh."); 
+							me:DropAwardItemFromCache(story.ItemCache, 1, 1);
+							me:AddDamgeFromCache(story.DamageCache,4);
+						end
+					else
+						me:AddMsg("[NAME] khai quật được rất nhiều khoáng thạch, hẳn là rất nhiều tiên kiếm hài cốt biến thành đi"); 
+						me:DropAwardItemFromCache(story.ItemCache, 1, 1);
+					end
+				]]></OKResult>
+			</li>
+		</Selections> 
+	</Story>
+
+	<Story Name="Story_MK_Inside" Parent="BaseFillingStory">
+		<DisplayName>Thái Cổ Kiếm Tiên Mộ Kiếm</DisplayName>
+		<Desc>Hạch tâm kiếm tiên mộ linh khí cuồng bạo, thanh âm nhiễu loạn réo rắt, tràn ngập một cỗ u linh mờ mịt nguy cơ cảm giác, [NAME] thậm chí hoài nghi đây là kiếm tiên mộ hay vẫn là chiến trường thượng cổ.</Desc>
+		<ItemCache>
+			<li>
+				<ThingDef>Item_HardWood</ThingDef> <!-- ngô đồng thần mộc -->
+				<Count>10</Count>
+				<Rate>0.16</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_SoulPearl</ThingDef> <!-- huyền tẫn châu -->
+				<Count>2</Count>
+				<Rate>0.16</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingCrystal</ThingDef> <!-- linh tinh -->
+				<Count>8</Count>
+				<Rate>0.16</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_StarEssence</ThingDef> <!-- tinh tủy -->
+				<Count>5</Count>
+				<Rate>0.14</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_SkyStone</ThingDef> <!-- đá thiên trụ -->
+				<Count>2</Count>
+				<Rate>0.12</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_ShuiEssence</ThingDef> <!-- Ngũ sắc kim liên -->
+				<Count>1</Count>
+				<Rate>0.08</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_MuEssence</ThingDef> <!-- mộc khô đằng -->
+				<Count>1</Count>
+				<Rate>0.08</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_HuoEssence</ThingDef> <!-- chu quả -->
+				<Count>1</Count>
+				<Rate>0.08</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_TuEssence</ThingDef> <!-- giả hoàng tinh -->
+				<Count>1</Count>
+				<Rate>0.08</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_JinEssence</ThingDef> <!-- lang gia quả -->
+				<Count>1</Count>
+				<Rate>0.08</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_QieDaoGuo</ThingDef> <!-- thiết đạo quả -->
+				<Count>1</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_YanDaoGuo</ThingDef> <!-- diễn đạo quả -->
+				<Count>1</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_XieHunLu</ThingDef> <!-- tà hồn lộ -->
+				<Count>1</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_YuanHunLu</ThingDef> <!-- nguyên hồn lộ -->
+				<Count>1</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_ZaoHuaYuZi</ThingDef> <!-- hạt ngọc tạo hóa -->
+				<Count>1</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_XianBoneBall</ThingDef> <!-- thần xá lợi -->
+				<Count>1</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_XianBone</ThingDef> <!-- tiên nhân di cốt -->
+				<Count>1</Count>
+				<Rate>0.05</Rate>
+			</li>
+		</ItemCache>
+		<Selections>
+			<li>
+				<Display>Không nghĩ nhiều như vậy, bắt đầu thăm dò</Display>
+				<OKResult><![CDATA[	
+					local nR = (me:GetPhysique() + me:GetPerception() + me:GetCharisma() + me:GetIntelligence() + me:GetLuck())
+					local nY = me:RandomInt(40,90)
+					if me:GetLuck() >= 8 then
+						if nR >= nY then
+							me:AddMsg("[NAME] trong lúc thăm dò xuất hiện một thanh tràn ngập linh tinh thượng cổ Thần khí bay đến lượn quanh người. Biết cơ duyên đã đến, [NAME] cầm đến Thần khí, nhanh chóng dùng phá giới phù thoát đi.");  
+							me:DropAwardItem(GameMain:GetMod("_TKM"):Weapon_GetID(),1,"",-1,1);
+							me:AddModifier("Modifier_KTM_Happy2", false);
+						elseif nR >= (nY*5/6) then
+							me:AddMsg("[NAME] trong lúc thăm dò vậy mà rùng mình hoàn cảnh kiếm khí trùng thiên hướng bản thân phóng tới. [NAME] mau chóng phi độn tránh né đào tẩu, chịu đựng trọng thương mà kịp thời kích hoạt phá giới phù thoát kiếp. Trên đường đào tẩu vậy mà thuận tay thu được một chút kỳ trân dị vật."); 
+							me:DropAwardItemFromCache(story.ItemCache, 1, 1);
+							me:AddModifier("Modifier_KTM_Sad", false);
+							local bodyPart = {"LeftArm","RightArm","LeftLeg","RightLeg","Loin","Belly","Dorsum","LeftRibs1","RightRibs1","Nose","LeftEye","RightEye","LeftEar","RightEar",}
+							me:AddDamage("Fabao_CutOff",bodyPart[me:RandomInt(1,#bodyPart+1)], 1, XT(" Một tia kiếm khí "))
+							local i = me:RandomInt(2,6)
+							while (i > 0) do
+								me:AddDamgeFromCache(story.DamageCache,4);
+								i = i-1
+							end	
+						else
+							me:AddMsg("[NAME] trong lúc thăm dò vậy mà rùng mình hoàn cảnh kiếm khí trùng thiên hướng bản thân phóng tới. [NAME] mau chóng phi độn tránh né đào tẩu, chịu đựng trọng thương mà kịp thời kích hoạt phá giới phù thoát kiếp."); 
+							me:AddModifier("Modifier_KTM_Sad", false);
+							local bodyPart = {"LeftArm","RightArm","LeftLeg","RightLeg","Loin","Belly","Dorsum","LeftRibs1","RightRibs1","Nose","LeftEye","RightEye","LeftEar","RightEar",}
+							me:AddDamage("Fabao_CutOff",bodyPart[me:RandomInt(1,#bodyPart+1)], 1, XT(" Một tia kiếm khí "))
+							local i = me:RandomInt(2,8)
+							while (i > 0) do
+								me:AddDamgeFromCache(story.DamageCache,4);
+								i = i-1
+							end
+						end
+					else
+						me:AddMsg("[NAME] trong lúc thăm dò vậy mà rùng mình hoàn cảnh kiếm khí trùng thiên hướng bản thân phóng tới. [NAME] mau chóng phi độn tránh né đào tẩu, chịu đựng trọng thương mà kịp thời kích hoạt phá giới phù thoát kiếp."); 
+						me:AddModifier("Modifier_KTM_Sad", false);
+						local bodyPart = {"LeftArm","RightArm","LeftLeg","RightLeg","Loin","Belly","Dorsum","LeftRibs1","RightRibs1","Nose","LeftEye","RightEye","LeftEar","RightEar",}
+						me:AddDamage("Fabao_CutOff",bodyPart[me:RandomInt(1,#bodyPart+1)], 1, XT(" Một tia kiếm khí "))
+						local i = me:RandomInt(2,8)
+						while (i > 0) do
+							me:AddDamgeFromCache(story.DamageCache,4);
+							i = i-1
+						end
+					end
+				]]></OKResult>
+			</li>
+		</Selections> 
+	</Story>
+	
+	<Story Name="Story_MKStoneSword" Parent="BaseFillingStory">
+		<DisplayName>Tế Luyện</DisplayName>
+		<Desc>[NAME] tại bàn tay trích huyết, đem tưới ở trên thân thạch kiếm, vậy mà hoàn toàn bị thạch kiếm hấp thu.</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>Vận khởi niệm lực, thức tỉnh kiếm linh</Display>
+				<OKResult><![CDATA[
+				story:RemoveBindItem();	
+				local nR = me:RandomInt(1,15)
+				local wN = me:RandomInt(1,103)
+				local wID = "Item_MKSword_"..wN.."";
+				if nR < 3 then
+					me:AddMsg("Theo hấp thu máu huyết, thạch kiếm dần dần tróc ra lớp vỏ nham thạch. Kiếm vang minh minh, linh tính dị thường, dần phát ra mãnh liệt Thần khí khí tức."); 
+					me:DropAwardItem(wID,1,"",-1,1);
+				elseif nR < 5 then
+					me:AddMsg("[NAME] đem trong tay miệng vết thương bám vào trên thân kiếm, thạch kiếm đột nhiên phảng phất vật còn sống điên cuồng hấp thu. Tại [NAME] cảm thấy đầu choáng mắt hoa, mất máu quá nhiều vội vàng rút tay về, nhìn qua thạch kiếm giống như không có bất luận cái gì biến hóa");
+					me:DropAwardItem("Item_MKStoneSword",1);
+				else
+					me:AddMsg("[NAME] đem trong tay miệng vết thương bám vào trên thân kiếm, thạch kiếm đột nhiên phảng phất vật còn sống điên cuồng hấp thu. Tại [NAME] cảm thấy đầu choáng mắt hoa, mất máu quá nhiều vội vàng rút tay về, vậy mà thạch kiếm lại bạo toái thành bột mịn.");
+				end
+				]]></OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

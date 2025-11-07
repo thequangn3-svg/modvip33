@@ -1,0 +1,196 @@
+﻿<ThingDefs><List>
+
+	<ThingDef Type="Building" Name="Building_TKT" Parent="OrnamentBase">	
+		<ThingName>Thiên Không Thành</ThingName>
+		<Desc>[color=#FF3300]Một tòa cự đại sơn phong lơ lửng trên không, trấn áp phía dưới vực thẳm hung nhân yêu vật. Hạch tâm của nó chính là Thiên Không Điện.[/color]</Desc>
+		<TexPath>Spr\Building\TKDa.png</TexPath>
+		<TexScale>1</TexScale>
+		<SelectAble>1</SelectAble>	
+		<CastShadow>0</CastShadow>
+		<Rate>12</Rate>
+		<Beauty>25</Beauty>
+		<ElementKind>None</ElementKind>
+		<BlockLight>0</BlockLight>
+		<Tags>
+		</Tags>
+		<ShadowSize>
+			<x>1</x>
+			<y>1.2</y>
+		</ShadowSize>
+		<ColliderKind>NoPass</ColliderKind>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[0,1,1,1,0],
+			[1,1,3,1,1],
+			[0,1,1,1,0],
+			</Data>
+			<OffsetGroup>
+				<li><x>0</x><y>0</y></li>  <!-- 后 -->
+				<li><x>0</x><y>0</y></li>     <!-- 右 -->
+				<li><x>0</x><y>2.5</y></li>     <!-- 前 -->
+				<li><x>0</x><y>0</y></li>     <!-- 左 -->
+			</OffsetGroup>
+		</Collider>
+		<Building>
+			<MaxCount>1</MaxCount>
+			<BePackage>0</BePackage>
+			<CanMakeRoom>0</CanMakeRoom>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<HelperClass>BuildingHelperAutoLight</HelperClass>
+			<WorkTexPath>Spr\Building\TKDb.png</WorkTexPath>
+			<BeMade>
+				<WorkToMake>250</WorkToMake>
+				<Quality>0</Quality>
+				<CostItems>
+						<Item name = "Item_LingStone" count = "10"/>
+				</CostItems>
+			</BeMade>
+		</Building>
+		<StoryBnts>
+				<li Name="Music" Desc="Phát ngẫu nhiên một bản nhạc" Script="GameMain:GetMod('_TKT'):OnChangeMusic()" Icon="Spr/Icon/Music.png"/>
+				<li Name="Beauty" Desc="Các hình thức thay đổi ngoại hình nhân vật" Story="Story_Beauty" Cost="10" Icon="Spr/Icon/Beauty.png" Appoint="3"/>
+				<li Name="Exchange" Desc="Dùng điểm Tích phân trao đổi lấy các mặt hàng đặc biệt" Story="Story_Exchange" Cost="10" Icon="Spr/Icon/Exchange.png" Appoint="3"/>
+				<li Name="Money" Desc="Kiểm tra điểm Tích Phân tích lũy" Story="Story_Money" Cost="10" Icon="Spr/Icon/Money.png" Appoint="3"/>
+				<li Name="Boss" Desc="Triệu hoán khiêu chiến Hồng Hoang Hung Thú" Story="Story_CallBoss" Cost="10" Icon="Spr/Icon/Boss.png" Appoint="3"/>
+				<li Name="Fight" Desc="Khiêu chiến kẻ địch, thu hoạch chiến lợi phẩm cùng tích phân điểm thưởng" Story="Story_Fight" Cost="10" Icon="Spr/Icon/Fight.png" Appoint="3"/>				
+		</StoryBnts>
+		<Light>
+			<Value>70</Value>
+			<Failing>0.8</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>3</Radius>
+			<Color>FDAD00C6</Color>
+		</Light>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="Building_KTM" Parent="OrnamentBase">
+		<ThingName>Kiếm tiên mộ</ThingName>
+		<TexPath>Spr\Building\Kiem_Mo.png</TexPath>
+		<Desc>[color=#FF3300]Bí cảnh Thái cổ kiếm tiên mộ kiếm. Chân chân chính chính Hung địa nhưng cũng tràn ngập cơ duyên.[/color]</Desc>
+		<TexScale>1</TexScale>
+		<SelectAble>1</SelectAble>	
+		<CastShadow>0</CastShadow>
+		<Rate>12</Rate>
+		<Beauty>25</Beauty>
+		<ElementKind>None</ElementKind>
+		<BlockLight>0</BlockLight>
+		<Tags>
+		</Tags>
+		<ShadowSize>
+			<x>1</x>
+			<y>1.2</y>
+		</ShadowSize>
+		<ColliderKind>NoPass</ColliderKind>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[0,0,1,1,1,0,0],
+			[0,1,1,1,1,1,0],
+			[0,1,1,2,1,1,0],
+			[1,1,1,4,1,1,1],
+			</Data>
+			<OffsetGroup>
+				<li><x>0</x><y>0</y></li>  <!-- 后 -->
+				<li><x>0</x><y>0</y></li>     <!-- 右 -->
+				<li><x>-0.1</x><y>0.25</y></li>     <!-- 前 -->
+				<li><x>0</x><y>0</y></li>     <!-- 左 -->
+			</OffsetGroup>
+		</Collider>
+		<Building>
+			<MaxCount>1</MaxCount>
+			<BePackage>0</BePackage>
+			<CanMakeRoom>0</CanMakeRoom>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>		
+			<BeMade>
+				<WorkToMake>250</WorkToMake>
+				<Quality>0</Quality>
+				<CostItems>
+				</CostItems>
+			</BeMade>	
+		</Building>
+		<StoryBnts>
+			<li Name="Tiến vào" Desc="Tiến vào bí cảnh Mộ kiếm" Story="Story_GatePoint" Cost="10" Icon="Spr/Icon/Driver.png" Appoint="3"/>
+		</StoryBnts>
+		<Heat>
+			<Value>100</Value>
+			<Radius>5</Radius>
+			<Failing>1</Failing>
+			<FailRadius>1</FailRadius>
+		</Heat>
+		<Light>
+			<Value>70</Value>
+			<Failing>0.8</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>3</Radius>
+			<Color>FDAD00C6</Color>
+		</Light>
+	</ThingDef>
+
+	<ThingDef Type="Building" Name="Building_LHTD" Parent="OrnamentBase">
+		<ThingName>Luân Hồi Thánh Địa</ThingName>
+		<TexPath>Spr\Building\LHTD.png</TexPath>
+		<Desc>[color=#FF3300]Luân hồi thánh địa, thần bí mà cường đại. Tương truyền có thể đi thông tới dòng sông Luân hồi, nghịch chuyển hết thảy quỹ tích sinh mệnh. Nơi đó có một cây đèn dầu, thắp sáng tựa như ngọn hải đăng giúp những linh hồn lưu lạc được chỉ đường dẫn lối.[/color]</Desc>
+		<TexScale>1</TexScale>
+		<SelectAble>1</SelectAble>	
+		<CastShadow>0</CastShadow>
+		<Rate>12</Rate>
+		<Beauty>25</Beauty>
+		<ElementKind>None</ElementKind>
+		<BlockLight>0</BlockLight>
+		<Tags>
+		</Tags>
+		<ShadowSize>
+			<x>1</x>
+			<y>1.2</y>
+		</ShadowSize>
+		<ColliderKind>NoPass</ColliderKind>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[1,1,1,1,1,1,1],
+			[1,1,1,2,1,1,1],
+			[0,0,1,4,1,0,0],
+			</Data>
+			<OffsetGroup>
+				<li><x>0</x><y>0</y></li>  <!-- 后 -->
+				<li><x>0</x><y>0</y></li>     <!-- 右 -->
+				<li><x>0</x><y>3</y></li>     <!-- 前 -->
+				<li><x>0</x><y>0</y></li>     <!-- 左 -->
+			</OffsetGroup>
+		</Collider>
+		<Building>
+			<MaxCount>1</MaxCount>
+			<BePackage>0</BePackage>
+			<CanMakeRoom>0</CanMakeRoom>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<BeMade>
+				<WorkToMake>250</WorkToMake>
+				<Quality>0</Quality>
+				<CostItems>
+						<Item name = "Item_LingStone" count = "10"/>
+				</CostItems>
+			</BeMade>	
+		</Building>
+		<StoryBnts>
+			<li Name="Tiến vào" Desc="Tiến vào Luân hồi thánh địa" Story="Story_LHTD" Cost="10" Icon="Spr/Icon/Driver.png" Appoint="3"/>
+		</StoryBnts>
+		<Heat>
+			<Value>-60</Value>
+			<Radius>5</Radius>
+			<Failing>1</Failing>
+			<FailRadius>1</FailRadius>
+		</Heat>
+		<Light>
+			<Value>70</Value>
+			<Failing>0.8</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>3</Radius>
+			<Color>FDAD00C6</Color>
+		</Light>
+	</ThingDef>
+
+</List></ThingDefs>

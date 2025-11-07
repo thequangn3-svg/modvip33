@@ -1,0 +1,4987 @@
+<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="Item_MKStoneSword" Parent="WeaponBase">
+		<ThingName>Tàn phá thạch kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\StoneSword.png</TexPath>
+		<Desc>Một loại dường như dùng nham thạch chế tạo mà thành Thạch kiếm, trong đó ẩn ẩn toát ra Thần khí hơi thở. [color=#FF9C0A]Dùng tinh huyết tế luyện có khả năng đánh thức kiếm linh, nhìn đến chân dung bổn kiếm[/color]</Desc>
+		<MaxStack>1</MaxStack>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<ElementKind>Chaos</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>0.3</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.1"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.1"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.1"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/stonesword.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<StoryBnts>
+			<li Name="Tế Luyện" Desc="Trích huyết tế luyện, giám định Cổ Kiếm" Story="Story_MKStoneSword" Cost="10" Icon="res/sprs/ui/icon_hand"/>
+		</StoryBnts>
+	</ThingDef>
+
+
+	<ThingDef Type="Item" Name="Item_MKSword_1" Parent="WeaponBase">
+		<ThingName>Xích huyết kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0001.png</TexPath>
+		<Desc>Từ Yêu tộc thợ rèn lấy xích huyết quặng rèn khoan nhận kiếm, độ cứng không cao, sắc bén không đủ.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/67.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_2" Parent="WeaponBase">
+		<ThingName>Thiền văn</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0002.png</TexPath>
+		<Desc>Thân kiếm mỏng như cánh ve trường kiếm, cùng tầm thường binh khí so sánh với, thiếu một phân cương mãnh, nhiều một chút lịch sự tao nhã.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/65.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_3" Parent="WeaponBase">
+		<ThingName>Hàn cực băng hồn</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0003.png</TexPath>
+		<Desc>Một từ băng tinh tạo thành tuyệt mỹ chi kiếm, bất luận kẻ nào được đến kiếm này đều sẽ yêu thích không buông tay, truyền thuyết kiếm này sẽ lựa chọn chính mình chủ nhân.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/72.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_4" Parent="WeaponBase">
+		<ThingName>Hạc dực kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0004.png</TexPath>
+		<Desc>Ký túc trong truyền thuyết linh điểu —— tiên hạc linh hồn thần kiếm, nhìn như nhẹ nhàng thân kiếm lại dị thường cứng cỏi, có thể nhẹ nhàng cắt ra khoáng thạch.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>
+				<ModPath>Mod/WeaponKTM/73.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_5" Parent="WeaponBase">
+		<ThingName>Bách vũ</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0005.png</TexPath>
+		<Desc>Thần rèn Mặc Trấm mô phỏng hạc dực kiếm, luyện bách điểu cốt làm tài liệu, lấy bách điểu tinh huyết tôi vào nước lạnh, kiếm thành thiên sinh dị tượng. Uy lực của nó thậm chí vượt qua hạc dực kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/62.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_6" Parent="WeaponBase">
+		<ThingName>Tinh cương thái đao</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0006.png</TexPath>
+		<Desc>Thần rèn Mặc trấm đúc nóng vô số hung nhận rèn luyện mà thành, này đem thái đao tràn ngập hung thần chi khí.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/75.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_7" Parent="WeaponBase">
+		<ThingName>Long thải</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0007.png</TexPath>
+		<Desc>Lấy bách niên giao long xương sống lưng luyện rèn mà thành yêu kiếm. Đem kiếm này đặt đáy nước, khi nước trong có thể thấy được dưới nước có giao long lúc ẩn lúc hiện, này yêu kiếm đúng là mang giao long ảo ảnh.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/79.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_8" Parent="WeaponBase">
+		<ThingName>Diệt hồng trần</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0008.png</TexPath>
+		<Desc>Thời cổ đoạn tình tiên nhân bội kiếm chi nhất, kiếm có danh chặt đứt hồng trần phiền não chi ý. Mũi kiếm quay quanh đan chéo mà lên, cho người ta một loại tâm niệm dây dưa, cảm xúc phiền loạn cảm giác, bình thường người nắm giữ dễ dàng mất khống chế.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/81.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_9" Parent="WeaponBase">
+		<ThingName>Hồng trần diệt</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0009.png</TexPath>
+		<Desc>Thời cổ đoạn tình tiên nhân bội kiếm chi nhất, kiếm có danh chặt đứt hồng trần phiền não chi ý. Mũi kiếm quay quanh đan chéo mà lên, cho người ta một loại tâm niệm dây dưa, cảm xúc phiền loạn cảm giác, bình thường người nắm giữ dễ dàng mất khống chế</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/74.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_10" Parent="WeaponBase">
+		<ThingName>Bách luyện</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0010.png</TexPath>
+		<Desc>Sử dụng bách luyện cương rèn mà thành thẳng đao, mũi kiếm sắc bén, đã từng làm tượng trưng thân phận một lãng nhân người sở hữu.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/61.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_11" Parent="WeaponBase">
+		<ThingName>Thiên phong toái</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0011.png</TexPath>
+		<Desc>Trong truyền thuyết chặt đứt Thập Vạn Đại Sơn thần kiếm, mũi kiếm có tinh mịn nha nhận, có thể xé rách đối thủ tứ chi, hơn nữa miệng vết thương khó có thể khép lại.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/83.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_12" Parent="WeaponBase">
+		<ThingName>Liệt thương khung</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0012.png</TexPath>
+		<Desc>Trong truyền thuyết có thể xé rách không gian thần kiếm, mũi kiếm có tinh mịn nha nhận, có thể xé rách đối thủ tứ chi, hơn nữa miệng vết thương khó có thể khép lại.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/77.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_13" Parent="WeaponBase">
+		<ThingName>Thất tinh kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0013.png</TexPath>
+		<Desc>Mũi kiếm toàn thân hoàng kim chế tạo, cũng khảm có tượng trưng thất tinh linh châu. Truyền thuyết từng là một người kiếm tiên bội kiếm, chỉ có say mê kiếm kiếm thuật cao thủ mới có thể phát huy hoàn toàn uy lực của nó.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/86.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_14" Parent="WeaponBase">
+		<ThingName>Lãnh phong</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0014.png</TexPath>
+		<Desc>Thân kiếm được trọng luyện có vẻ ánh sáng vô cùng, lộ ra một cổ hàn khí. Thanh kiếm này còn có cái ngoại quốc tên “Winter Soldier”</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/76.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_15" Parent="WeaponBase">
+		<ThingName>Tuyết minh</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0015.png</TexPath>
+		<Desc>Thần rèn mặc Trấm ở nào đó tuyết thiên, ngẫu nhiên gặp được trời giáng kỳ thạch, lấy chi đúc kiếm, sắc nhọn vô cùng. Vì kỷ niệm tuyết trung kỳ thạch, vì thanh kiếm này mệnh danh là “Tuyết minh”.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/94.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_16" Parent="WeaponBase">
+		<ThingName>Nhất tự điện kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0016.png</TexPath>
+		<Desc>Khi sử dụng tấn mãnh vô cùng, giống như tia chớp ngang trời, địch nhân liếc mắt một cái trông thấy liền tâm sinh nhút nhát, thanh thế cực kỳ khiếp người.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/97.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_17" Parent="WeaponBase">
+		<ThingName>Huyền mặc âm cực kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0017.png</TexPath>
+		<Desc>Toàn thân đen nhánh yêu kiếm, ở giết địch tình hình lúc ấy hấp thu địch nhân khí huyết. Bởi vì hấp thu đại lượng Ma tộc huyết, lưỡi dao vậy mà hiện ra u lam sắc phù văn.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/92.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_18" Parent="WeaponBase">
+		<ThingName>Huyền mặc dương cực kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0018.png</TexPath>
+		<Desc>Toàn thân đen nhánh yêu kiếm, ở giết địch tình hình lúc ấy hấp thu địch nhân khí huyết. Bởi vì hấp thu đại lượng Yêu tộc máu, lưỡi dao thượng hiện ra xích hồng sắc phù văn.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/91.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_19" Parent="WeaponBase">
+		<ThingName>Nham trảm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0019.png</TexPath>
+		<Desc>Trọng kiếm vô phong, đại xảo không công. Từ nham thạch chế tạo trọng kiếm, mũi kiếm dày nặng, khi chém thường thường có thể cho đối thủ cho bị trọng thương.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/95.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_20" Parent="WeaponBase">
+		<ThingName>Bát sát</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0020.png</TexPath>
+		<Desc>Một trảm đả thương địch thủ tám chỗ, bởi vậy kiếm lệ khí quá nặng, bị kiếm tiên phong ấn, truyền thuyết sử dụng kiếm này sẽ mang đến điềm rủi.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/63.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_21" Parent="WeaponBase">
+		<ThingName>Loan ngọc</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0021.png</TexPath>
+		<Desc>Cổ đại một vị đế vương đạt được một khối tràn ngập linh khí thông linh ngọc bích, này ngọc bích vì đế quốc chắn kiếp mà nứt, đế vương không đành lòng, đem này tạo hình thành đôi kiếm phong.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/80.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_22" Parent="WeaponBase">
+		<ThingName>Thanh y</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0022.png</TexPath>
+		<Desc>Truyền thuyết là một người thiếu niên cùng gánh hát thiếu nữ yêu nhau, nhưng con hát thân phận hèn mọn đã chịu thế tục cản trở, thiếu nữ lấy kiếm này tương tặng, mong người trong lòng có thể nhìn vật nhớ người.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/85.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_23" Parent="WeaponBase">
+		<ThingName>Thái hòa diệu thiên</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0023.png</TexPath>
+		<Desc>Tương truyền cổ đạo tông trấn tông thần kiếm, có trừ tà trấn ác năng lực. Sau lại vì tông môn huỷ diệt mà không biết tung tích.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/90.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_24" Parent="WeaponBase">
+		<ThingName>Xuyên vân</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0024.png</TexPath>
+		<Desc>Thân kiếm khắc lưu vân hoa văn, uyển chuyển nhẹ nhàng vô cùng, đặt trong tay mà không thấy nặng.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/68.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_25" Parent="WeaponBase">
+		<ThingName>Xích hoàng</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0025.png</TexPath>
+		<Desc>Chuôi kiếm giống như một cái niết bàn trọng sinh phượng hoàng, một bước lên trời, mang ra một cổ lửa cháy lan tràn thân kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/66.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_26" Parent="WeaponBase">
+		<ThingName>U hoàng</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0026.png</TexPath>
+		<Desc>Chuôi kiếm giống như một sợi oan hồn phượng hoàng, một bước lên trời, mang ra một cổ oán linh chi hỏa lan tràn thân kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/96.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_27" Parent="WeaponBase">
+		<ThingName>Tư quân lệ</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0027.png</TexPath>
+		<Desc>Tưởng niệm phu quân, nữ thợ rèn ngày ngày rơi lệ đúc kiếm. Trượng phu khải hoàn chiến trường trở về, trong phòng chỉ để lại phía trước cửa sổ một thanh kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/88.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_28" Parent="WeaponBase">
+		<ThingName>Hạng lôi chi nhận</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0028.png</TexPath>
+		<Desc>Thượng cổ một tu tiên đại năng, bằng độc môn thủ đoạn trói ấn thiên kiếp lôi phạt, rèn mà thành. Huy kiếm có lôi đình chi uy.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/70.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_29" Parent="WeaponBase">
+		<ThingName>Thanh cương ảnh</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0029.png</TexPath>
+		<Desc>Tinh chuẩn cùng tùy ý, chính là đồ tể cùng giải phẫu khác nhau.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/84.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_30" Parent="WeaponBase">
+		<ThingName>Ma kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0030.png</TexPath>
+		<Desc>Khương Quốc Thái Tử Long Dương đúc ra, lấy hoàng muội Long Quỳ xử nữ tinh huyết tế luyện mà thành. Là một thanh kiếm có sinh mệnh, nhưng đem cừu hận, oán khí, chiến ý chờ chuyển hóa thành chính mình linh lực, Lục giới hiếm có đối thủ.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/82.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_31" Parent="WeaponBase">
+		<ThingName>Trấn yêu kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0031.png</TexPath>
+		<Desc>Thiên Đế Phục Hy lấy thần tuyền tuyền hồn, dung hợp thiên ngoại thần thiết đúc mà thành, sau ban cho tiên thảo nuôi dưỡng. Nhân tiên thảo ở tân Tiên giới gặp kiếp nạn mà lưu lạc nhân gian. Trấn yêu kiếm có kinh sợ yêu ma thần lực, bị Thục Sơn Tiên Kiếm Phái tôn sùng là trấn phái chi bảo.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/98.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_33" Parent="WeaponBase">
+		<ThingName>Thạch khắc</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0033.png</TexPath>
+		<Desc>Viễn cổ thời kỳ một ít phương tây tu sĩ thờ phụng xưng là “Thần” tồn tại ẩn chứa giáo lí tấm bia đá. Ở ngày đó phương tây tu sĩ bị một đại năng huỷ diệt sau, phát hiện này tấm bia đá kiên cố không thể phá vỡ, tự mang thần uy, vì thế đem luyện hóa thành bảo kiếm.</Desc>
+		<Beauty>100</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/87.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_34" Parent="WeaponBase">
+		<ThingName>Toản thạch kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0034.png</TexPath>
+		<Desc>Này tựa hồ là một cái người tiến vào kiếm tiên mộ lưu lại bội kiếm.</Desc>
+		<Beauty>90</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/100.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_35" Parent="WeaponBase">
+		<ThingName>Lưu hỏa</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0035.png</TexPath>
+		<Desc>Kiếm này từ bẩm sinh hỏa tinh dung hợp lưu huỳnh chế tạo, toàn thân tản ra lưu huỳnh khí vị, phảng phất tùy thời sẽ bốc cháy lên.</Desc>
+		<Beauty>90</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/78.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_36" Parent="WeaponBase">
+		<ThingName>Tòng tâm trọng kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0036.png</TexPath>
+		<Desc>Thượng cổ thời kỳ một vị tên là Mã Kỳ đoạt phương tây tu sĩ bội kiếm. Người này chỉ thiện phòng thủ, cũng không chủ động xuất kích, bị xưng là vương bát đản.</Desc>
+		<Beauty>90</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/64.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_37" Parent="WeaponBase">
+		<ThingName>Huyết giao</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0037.png</TexPath>
+		<Desc>Thượng cổ thời kỳ một người phương tây tu sĩ chém giết một cái huyết sắc ứng long, rút ra long hồn đúc kiếm, mũi kiếm tự mang kịch độc.</Desc>
+		<Beauty>90</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/93.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_38" Parent="WeaponBase">
+		<ThingName>Bạch cốt</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0038.png</TexPath>
+		<Desc>Kiếm này nguyên là Bạch Hổ một khối xương khô, ngẫu nhiên gặp được cao tăng độ hóa, gạt bỏ đi lệ khí, bảo lưu lại linh tính. Cao tăng đem luyện thành phục ma trượng, mang theo trên người ôn dưỡng, này bạch cốt thế nhưng sinh phật tính. Đáng tiếc một ngày phương tây tu sĩ xâm lấn, chùa miếu bị hủy, cao tăng bị giết. Này thông linh cốt ngọc cũng bị rèn thành kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/60.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_39" Parent="WeaponBase">
+		<ThingName>Đả thần</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0039.png</TexPath>
+		<Desc>Tục truyền là một vị trải qua phong thần chi chiến đại năng, phỏng chế Khương Tử Nha vũ khí, nhưng mà uy lực của nó cùng chân chính đánh thần tiên so sánh với cũng không kém một tấc.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/69.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_40" Parent="WeaponBase">
+		<ThingName>Chân ngân</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0040.png</TexPath>
+		<Desc>Kiếm này vì một phương tây tu sĩ đem quán chú vô số tín ngưỡng chi lực đúc nóng mà thành, có được khư tà trấn ác uy năng.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/99.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_41" Parent="WeaponBase">
+		<ThingName>Trớ chú chi nhận</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0041.png</TexPath>
+		<Desc>Một phương tây tu sĩ đem suốt đời tín niệm quán chú vào kiếm. Tại sau khi chết mũi kiếm hấp thu tín niệm từng bước chuyển hóa thành oán niệm, bất luận người cùng thanh kiếm này tiếp xúc sẽ nhận lấy nguyền rủa.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/101.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_42" Parent="WeaponBase">
+		<ThingName>Tiền nhậm già li bổng</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0042.png</TexPath>
+		<Desc>Trong truyền thuyết tiền nhiệm già li bổng, nghe nói là từ phương tây bọn kỵ sĩ tín niệm ngưng kết mà thành, chỉ cần đối với này lập hạ lời thề liền sẽ sở hữu thần kỳ vũ khí.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/71.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_43" Parent="WeaponBase">
+		<ThingName>Thanh minh</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0043.png</TexPath>
+		<Desc>Kiếm này khởi nguồn Quỷ giới, người nắm giữ sẽ đạt được khám phá vô căn cứ năng lực.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/1.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_44" Parent="WeaponBase">
+		<ThingName>Tam tiêm lưỡng nhận kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0044.png</TexPath>
+		<Desc>Thượng cổ thời kỳ, cổ tu đại chiến. Một cái tên là Dương Tiễn chân tiên bị địch nhân đánh chết sau, này ái đao cũng bị địch nhân đúc nóng thành một thanh kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/2.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_45" Parent="WeaponBase">
+		<ThingName>Địa hỏa</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0045.png</TexPath>
+		<Desc>Phương tây một cái tu sĩ, lấy bí pháp đem địa tâm chi hỏa luyện hóa thành kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/3.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_46" Parent="WeaponBase">
+		<ThingName>Du long trảm nguyệt</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0046.png</TexPath>
+		<Desc>Trong truyền thuyết võ thánh Vân Trường, phỏng chế Thanh Long Yển Nguyệt Đao chế tác bội kiếm, khi huy kiếm có ba phần long uy.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/4.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_47" Parent="WeaponBase">
+		<ThingName>Cực quang</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0047.png</TexPath>
+		<Desc>Thần rèn Mặc Trấm, tại cực bắc ngẫu nhiên gặp được cực quang, thải chi luyện hóa vì kiếm, thân kiếm như cực quang sáng lạn.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/5.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_48" Parent="WeaponBase">
+		<ThingName>Trác long trùy</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0048.png</TexPath>
+		<Desc>Thượng cổ thời kỳ phương tây một tu sĩ ái kiếm. Này tu sĩ bằng vào tôn xưng có thể nối liền hết thảy phòng ngự “Long trùy” kiếm pháp, tung hoành nhất thời. Hậu nhân phân tích, này kiếm chiêu ba phần dựa kiếm thế, bảy phần dựa bảo kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/6.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_49" Parent="WeaponBase">
+		<ThingName>Tử bôn</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0049.png</TexPath>
+		<Desc>Hi hữu tử sắc khoáng thạch chế tạo bảo kiếm. Như thế trân quý tài liệu, đúc thành thường thường vô kỳ bảo kiếm, này bản thân chính là một cọc kỳ sự.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/7.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_50" Parent="WeaponBase">
+		<ThingName>Quỷ họa</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0050.png</TexPath>
+		<Desc>Thượng cổ cuồng tu sĩ, dùng ác quỷ thịt làm thức ăn. Hắn bội kiếm trường kỳ tẩm dâm quỷ huyết, liền thông linh tính.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/8.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_51" Parent="WeaponBase">
+		<ThingName>Trấn ác</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0051.png</TexPath>
+		<Desc>Rồng sinh chín con, đệ thất tử Bệ Ngạn, giống nhau mà hảo tụng, thông thường dùng để khắc với nhà giam trấn áp tù phạm. Có đại năng lấy được thần thú Bệ Ngạn huyết, rèn thành kiếm này, lấy đó trừng ác trừ gian.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/9.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_52" Parent="WeaponBase">
+		<ThingName>Ác thương</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0052.png</TexPath>
+		<Desc>Kiếm này các đời chủ nhân đều là đại gian đại ác người, đạt được kiếm này người chuyện thứ nhất đó là tàn sát cửu tộc. Không ai biết vì cái gì bọn họ sẽ làm như vậy.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/10.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_53" Parent="WeaponBase">
+		<ThingName>Bách chuyển lôi minh</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0053.png</TexPath>
+		<Desc>Một vị lịch kiếp trăm lần đại năng, thông qua phân tích thiên kiếp lôi đình nguyên lý mà tạo ra một thanh thần binh. Có thể đem người sử dụng linh khí chuyển hóa thành lôi kiếp lôi đình năng lượng.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/11.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_54" Parent="WeaponBase">
+		<ThingName>Quỷ yêu sóc</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0054.png</TexPath>
+		<Desc>Cực đông một thôn làng bị huỷ diệt bởi quỷ yêu dạ hành, hậu nhân ở trong thôn chỉ nhìn thấy thanh kiếm này.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/12.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_55" Parent="WeaponBase">
+		<ThingName>Diện ngật đáp</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0055.png</TexPath>
+		<Desc>Thượng cổ một chú kiếm sư tại ăn mì ngủ gật, bị ngã xuống một bát nước tương, vậy mà nảy ra linh cảm, đúc thành thanh kiếm này.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/13.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_56" Parent="WeaponBase">
+		<ThingName>Thiên cơ</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0056.png</TexPath>
+		<Desc>Danh thợ Lỗ Ban xây dựng nhanh nhẹn linh hoạt trang bị, nghe nói có 1024 loại biến hóa, nhưng thao túng này biến hóa phương pháp đã thất truyền.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/14.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_57" Parent="WeaponBase">
+		<ThingName>Mân côi cức</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0057.png</TexPath>
+		<Desc>Đây là một đóa hoa hồng luyện hóa mà thành thứ kiếm, tuy rằng uy lực không cường, nhưng hơn ở xinh đẹp.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/15.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_58" Parent="WeaponBase">
+		<ThingName>Cương ngọc</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0058.png</TexPath>
+		<Desc>Kiếm này đúc nóng mấy cái đã huỷ diệt tiểu quốc truyền quốc ngọc tỷ mà thành, tuy có đế vương chi khí, rồi lại tràn ngập mất nước chi thương oán khí.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/16.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_59" Parent="WeaponBase">
+		<ThingName>Cự linh</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0059.png</TexPath>
+		<Desc>Lấy cự linh bò Tây Tạng xương cốt làm tài liệu luyện hóa mà thành, người sử dụng cần có ngàn cân cự lực mới có thể huy động.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/17.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_60" Parent="WeaponBase">
+		<ThingName>Khắc lí tư</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0060.png</TexPath>
+		<Desc>Một thanh có sinh mệnh ma kiếm, người nắm giữ ý thức sẽ bị không ngừng cắn nuốt, cuối cùng trở thành hắn con rối.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/18.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_61" Parent="WeaponBase">
+		<ThingName>Thông minh</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0061.png</TexPath>
+		<Desc>Lấy Quỷ giới độc hữu u ảnh quặng rèn luyện, có phá giới năng lực, nghe nói người nắm giữ bằng vào kiếm này che đậy tự thân hơi thở, tiến tới tự do đi tới đi lui nhân loại cùng Quỷ giới.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/19.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_62" Parent="WeaponBase">
+		<ThingName>Xích quỷ vương kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0062.png</TexPath>
+		<Desc>Một phương bá chủ “Xích Quỷ Vương” bội kiếm, kiếm thế cương mãnh, uy lực vô cùng.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/20.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_63" Parent="WeaponBase">
+		<ThingName>Chấp pháp giả</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0063.png</TexPath>
+		<Desc>Thượng cổ tông môn đại quang minh giáo chấp pháp giả bội kiếm, chế thức chế tạo, ngũ kim một kiện. Nghe nói có thể đem kiềm giữ đồng dạng vũ khí người linh khí càng tốt dung hợp, cho nên áp dụng với quân đoàn chiến tranh.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/21.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_64" Parent="WeaponBase">
+		<ThingName>Phù văn chiến đao</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0064.png</TexPath>
+		<Desc>Phương tây mỗ tu sĩ đem từ thái cổ bí cảnh tìm được thái cổ phù văn khảm với phía trên mũi kiếm. Theo học giả phân tích, này năm cái phù văn đại biểu cho: sắc bén, cắt, trọng kích, kiên cố, tái sinh.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/22.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_65" Parent="WeaponBase">
+		<ThingName>Long địch</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0065.png</TexPath>
+		<Desc>Phương tây một tu sĩ đem giao long trứng luyện chế thành bảo châu, khảm ở trên thân kiếm. Thông qua không ngừng rút ra giao long ấu thể sinh mệnh lực tới tăng lên vũ khí uy lực.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/23.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_66" Parent="WeaponBase">
+		<ThingName>Đoá cốt giả</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0066.png</TexPath>
+		<Desc>Một cái to lớn khảm đao, bằng vào sắc bén nhận khẩu cùng tự thân trọng lượng, không cần cái gì kiếm thuật là có thể tạo thành đại lượng thương tổn.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/24.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_67" Parent="WeaponBase">
+		<ThingName>Tranh tranh</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0067.png</TexPath>
+		<Desc>Thượng cổ một tiểu quốc, quốc dân đều giỏi âm luật. Ngoại quốc tới phạm, quốc gia huỷ diệt. Trước khi vẫn lạc đế vương soạn một bản nhạc, đạn kiếm tấu nhạc, kiếm minh tranh tranh, khiến cho thiên địa linh khí cộng hưởng, sinh ra mưa to cùng động đất, địch quốc quân đội cùng tiểu quốc cùng hủy diệt.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/25.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_68" Parent="WeaponBase">
+		<ThingName>Bạo long kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0068.png</TexPath>
+		<Desc>Phương tây một khổ tu sĩ, tay không đánh chết một con bạo long. Vì khuếch trương chính mình công huân, hắn đem này bạo long luyện hóa thành kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/26.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_69" Parent="WeaponBase">
+		<ThingName>Kim xà kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0069.png</TexPath>
+		<Desc>Chuôi kiếm giống như một con rắn uốn lượn mà thành, yêu mị mà có linh tính, khi huy động giống như kim xà xuất động, làm người khó có thể đoán trước quỹ đạo.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/27.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_70" Parent="WeaponBase">
+		<ThingName>Quỷ bức</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0070.png</TexPath>
+		<Desc>U lục sắc thân kiếm là từ nào đó bí chế ô uế dịch thể mà thành, bị thương đến, miệng vết thương sẽ thối rữa.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/28.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_71" Parent="WeaponBase">
+		<ThingName>Sương phá kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0071.png</TexPath>
+		<Desc>Mũi kiếm luyện từ vạn niên huyền băng, toàn thân tản ra hàn khí.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/29.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_72" Parent="WeaponBase">
+		<ThingName>Khuyển nhung chưởng</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0072.png</TexPath>
+		<Desc>Phương tây một tu sĩ đem khuyển nhung người khổng lồ xương tay luyện hóa thành kiếm, nắm giữ có thể đạt được khuyển nhung người khổng lồ cường đại lực lượng.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/30.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_73" Parent="WeaponBase">
+		<ThingName>Giá thị kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0073.png</TexPath>
+		<Desc>Nguồn gốc bất tường, chỉ biết đây là một thanh kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/31.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_74" Parent="WeaponBase">
+		<ThingName>Thượng thanh hóa cực kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0074.png</TexPath>
+		<Desc>Trong truyền thuyết thượng thanh chi kiếm, có thể khiến người linh đài thanh minh.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/32.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_75" Parent="WeaponBase">
+		<ThingName>Khuyển soa kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0075.png</TexPath>
+		<Desc>Viễn cổ tu sĩ đại chiến, một tu sĩ đánh chết phương tây tam đầu khuyển, cũng lấy này răng nanh luyện hóa thành kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/33.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_76" Parent="WeaponBase">
+		<ThingName>Ngạc vẫn</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0076.png</TexPath>
+		<Desc>Tiền sử cá sấu khổng lồ cốt da rèn thành cự kiếm. Nếu bị đánh trúng, sẽ giống bị cá sấu cắn xé con mồi khó có thể tránh thoát.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/34.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_77" Parent="WeaponBase">
+		<ThingName>Chương vưu</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0077.png</TexPath>
+		<Desc>Nghe nói này thông thiên mực ống khổng lồ tinh phách luyện chế mà thành bảo kiếm, ở thân kiếm ẩn ẩn có thể ngửi được hải vị. Trảm địch nhân miệng vết thương tràn đầy cảm giác giống như bị giác hút xúc tua quất roi.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/35.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_78" Parent="WeaponBase">
+		<ThingName>Chế hành thẩm phán</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0078.png</TexPath>
+		<Desc>Phương tây quang minh giáo trọng tài sở giáo chủ bội kiếm. Giáo huấn tuyệt đối bình đẳng pháp chế quan niệm, nghe nói ở giáo chủ trong tay có thể mở ra thẩm phán kết giới, làm cho mọi người năng lực bình đẳng. Nhưng bởi vì quang minh giáo huỷ diệt, rốt cuộc vô duyên nhìn thấy lại này thẩm phán kết giới.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/36.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_79" Parent="WeaponBase">
+		<ThingName>Vu yêu chi ngạc</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0079.png</TexPath>
+		<Desc>Phương tây một tu sĩ lấy vu yêu xương sống rèn lợi kiếm, có được cực cường “Phá pháp” hiệu quả.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/37.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_80" Parent="WeaponBase">
+		<ThingName>Tai ách long tích I</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0080.png</TexPath>
+		<Desc>Phương tây một tu sĩ sử dụng ác long xương sống rèn thành ma kiếm. Bị đúc thành kiếm sau, này ác long tựa như vẫn cứ tồn tại.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/38.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_81" Parent="WeaponBase">
+		<ThingName>Tai ách long tích II</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0081.png</TexPath>
+		<Desc>Tai ách long tích hấp thu vô số oan hồn sau, khí hồn ác long linh hồn dần dần thức tỉnh.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>84</Damage>
+				<AttackSpeed>2.4</AttackSpeed>
+				<AttackRange>2.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/39.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_82" Parent="WeaponBase">
+		<ThingName>Tai ách long tích III</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0082.png</TexPath>
+		<Desc>Tai ách long tích hấp thu vô số huyết nhục về sau, ác long có thể sống lại, bất quá đây là một loại khác hình thức……</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>96</Damage>
+				<AttackSpeed>3.6</AttackSpeed>
+				<AttackRange>2.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/40.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_83" Parent="WeaponBase">
+		<ThingName>U ảnh yêu nguyệt</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0083.png</TexPath>
+		<Desc>Lấy Ma giới u ảnh khoáng thạch chế tạo lưỡi dao sắc bén, vì hấp thu minh nguyệt mà có linh tính.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/41.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_84" Parent="WeaponBase">
+		<ThingName>Ám thực liệt nhật</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0084.png</TexPath>
+		<Desc>Lấy Ma giới u ảnh khoáng thạch chế tạo lưỡi dao sắc bén, vì hấp thu minh nhật mà có linh tính.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/42.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_85" Parent="WeaponBase">
+		<ThingName>Ảm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0085.png</TexPath>
+		<Desc>Ngươi chăm chú nhìn vực sâu, vực sâu cũng ở nhìn chăm chú nhìn ngươi. Tựa hồ có thể hấp thu hết thảy ma kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>112</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="19"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="19"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/43.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_86" Parent="WeaponBase">
+		<ThingName>Tấn long thái đao</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0086.png</TexPath>
+		<Desc>Sử dụng tấn long thân trên làm tài liệu sống chế tạo thái đao, cầm lấy ngươi chính là mãnh Hán Vương!</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/44.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_87" Parent="WeaponBase">
+		<ThingName>Hiểu mộng</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0087.png</TexPath>
+		<Desc>Trang sinh hiểu mộng mê hồ điệp, vọng đế xuân tâm thác đỗ quyên. Đạo gia đại năng thôn trang trong mộng hóa điệp, tỉnh mà rèn kiếm, đặt tên “Hiểu mộng”.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/45.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_88" Parent="WeaponBase">
+		<ThingName>Hoang thần ma khô I</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0088.png</TexPath>
+		<Desc>Sử dụng địa hoang thần hài cốt rèn mà thành, phảng phất có sinh mệnh lực.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/46.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_89" Parent="WeaponBase">
+		<ThingName>Hoang thần ma khô II</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0089.png</TexPath>
+		<Desc>Hoang thần ma khô hấp thu vô số oan hồn tẩm bổ ký túc trong đó hoang thần kiếm linh, do đó mà kích phát kiếm uy lực.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>82</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/47.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_10" Parent="WeaponBase">
+		<ThingName>Hoang thần ma khô III</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0010.png</TexPath>
+		<Desc>Hoang thần ma khô hấp thu vô số huyết nhục, kiếm ngân truyền đến chiến ca tiếng tim đập.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>92</Damage>
+				<AttackSpeed>2.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/48.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_91" Parent="WeaponBase">
+		<ThingName>Huyễn minh</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0091.png</TexPath>
+		<Desc>Sử dụng huyễn minh giới Tử Tinh khoáng thạch rèn mà thành, nghe nói người nắm giữ có thể xuyên qua người khác mộng cảnh.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/49.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_92" Parent="WeaponBase">
+		<ThingName>Phi tàn kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0092.png</TexPath>
+		<Desc>Nhìn qua là tàn kiếm, trên thực tế đúng là một thanh tàn kiếm. Tuy rằng là tàn kiếm, nhưng nhân tàn mà sinh oán, nhân oán mà sinh kiếm linh.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/50.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_93" Parent="WeaponBase">
+		<ThingName>Thanh phù thần kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0093.png</TexPath>
+		<Desc>Thượng cổ đạo môn thanh phù tông trấn tông thần kiếm, thân kiếm triện có 2744 cái phù văn. Là phù đạo phát triển cột mốc lịch sử tiêu chí.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/51.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_94" Parent="WeaponBase">
+		<ThingName>Phi ngọc</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0094.png</TexPath>
+		<Desc>Thân kiếm toàn thân từ vạn niên huyền băng mà thành, xúc tua phát lạnh. Mũi kiếm thông hiểu sáng ngời, sau có thơ vân: “Sương ngưng thanh hãn giản, băng thấu bích du lân.”</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/52.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_95" Parent="WeaponBase">
+		<ThingName>Trảm xích tiêu</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0095.png</TexPath>
+		<Desc>Ngày xưa Hán Cao Tổ cầm xích tiêu kiếm trảm bạch xà dựng lên nghĩa, gây dựng đại hán cơ nghiệp. Này xích tiêu kiếm chỉ là phỏng chế phẩm, nhưng sở dụng chi tài vì mười hai luyện Canh Kim đinh hỏa tinh hoa, bởi vậy có càng cường đại linh lực.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/53.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_96" Parent="WeaponBase">
+		<ThingName>Chúc âm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0096.png</TexPath>
+		<Desc>Mũi kiếm như thứ tật, kiếm cách có minh đuốc. Chỉnh thanh kiếm tản ra một tia u minh hơi thở.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/54.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_97" Parent="WeaponBase">
+		<ThingName>Cung vũ kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0097.png</TexPath>
+		<Desc>Tục truyền này là thiên bạch ngọc trân quý tài liệu đúc thành, tuy nghe danh thực bình thường, nhưng dù sao cũng là thần vật sở chế, bởi vậy vẫn có rất mạnh uy lực.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/55.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_98" Parent="WeaponBase">
+		<ThingName>Chung quỳ phá tà nhận</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0098.png</TexPath>
+		<Desc>Tục truyền là quỷ thần Chung Quỳ khi bắt quỷ sử dụng qua trọng đao, đối với quỷ vật có phi thường giống nhau hiệu quả.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/56.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_99" Parent="WeaponBase">
+		<ThingName>Chước tâm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0099.png</TexPath>
+		<Desc>Tục truyền này địa hỏa chi tinh cùng ác long linh hồn luyện hóa mà thành ma kiếm, lây dính máu tươi sau sẽ trở nên dị thường nóng rực.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/57.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_100" Parent="WeaponBase">
+		<ThingName>Thanh liên</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0100.png</TexPath>
+		<Desc>Một thầy y, vì không đành lòng nhìn người bệnh ở trong quá trình cứu trị thừa nhận thống khổ, liền tính sống lại cũng thường thường sẽ có tàn tật. Bởi vậy đem rèn thành chuôi cự kiếm, có thể hữu hiệu thả hiệu suất cao ngạch đánh chết địch nhân.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/58.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_101" Parent="WeaponBase">
+		<ThingName>Tam bảo</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\guSword_0101.png</TexPath>
+		<Desc>Sử dụng thần điểu “Tím tiêu thích ma điêu” trên người trân quý nhất ba loại bảo tài rèn mà thành, lấy cương mãnh vô cùng chính vũ làm kiếm tích, lấy cứng cỏi quan bách thú nhung vũ làm kiếm cách, lấy thần hồn hợp tinh huyết luyện hóa làm mũi kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>36</Damage>
+				<AttackSpeed>1.2</AttackSpeed>
+				<AttackRange>3.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/59.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_MKSword_102" Parent="WeaponBase">
+		<ThingName>Thái sơ kiếm</ThingName>
+		<TexPath>Spr\Equip\WeaponKTM\StoneSword.png</TexPath>
+		<Desc>Thượng cổ thời kỳ, nơi cực bắc có một tiên sơn, thu hết thiên địa linh khí, hàng năm sinh trưởng kỳ hoa dị quả, trong rừng toàn là chim quý thú lạ. Tại đây sơn phong có một cự thạch, hàng năm hấp thu thiên địa linh khí, liền có linh trí. Tùy mưa móc phong sương điêu thực, này cự thạch thế nhưng thành nhất kiếm hình, vì Thiên Đạo tán thành thế gian đệ nhất cổ kiếm.</Desc>
+		<Beauty>25</Beauty>
+		<MaxStack>1</MaxStack>	
+		<Rate>12</Rate>
+		<HideInOtherWorld>1</HideInOtherWorld>
+		<NotRandom>1</NotRandom>
+		<ElementKind>Chaos</ElementKind>
+		<Item Lable="Weapon">
+			<FabaoSuffix>剑</FabaoSuffix>
+			<NotRandom>1</NotRandom>		
+			<PhysicalLables>
+					<li>GreatThing_Ling</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+					<li>GreatThing_Attack</li>
+			</PhysicalLables>	
+			<Equip>	
+				<Damage>120</Damage>
+				<AttackSpeed>4.2</AttackSpeed>
+				<AttackRange>2.5</AttackRange>
+				<AtkDamage>
+					<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+					<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+					<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+				</AtkDamage>
+				<AtkAnis>
+					<li Name="LJpugong1" HitPoint="11"/>
+					<li Name="LJpugong2" HitPoint="9"/>
+					<li Name="LJpugong3" HitPoint="15"/>
+					<li Name="LJpugong4" HitPoint="9"/>
+				</AtkAnis>
+				<WeaponKind>Sword</WeaponKind>		
+				<ModPath>Mod/WeaponKTM/stonesword.FBX</ModPath>
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>35</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>0.9</AddionFailing>
+			<AddionFailRadius>2</AddionFailRadius>
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+	</ThingDef>
+
+</List></ThingDefs>

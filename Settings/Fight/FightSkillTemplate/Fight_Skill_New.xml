@@ -1,0 +1,184 @@
+<FightSkills><List>	
+
+	<Skill Name="Fight_Light">
+		<DisplayName>Cực quang xạ tuyến</DisplayName>
+		<Icon>Spr/Equip/Skill/Light.png</Icon>
+		<ClassName>MSkill</ClassName>
+		<Element>None</Element>
+		<Value>10</Value>
+		<LingCost>0</LingCost>
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>0</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>0</SingTime>
+		<CD>0</CD>
+		<Shape>Missile</Shape>
+		<Radius>15</Radius>
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>89</MissileEffect>
+		<BombEffect>39</BombEffect>
+		<HitEffect>39</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>20</Speed>
+			<Shake>1</Shake>
+			<BombRadius>25</BombRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Dark">
+		<DisplayName>Cực ám xạ tuyến</DisplayName>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<ClassName>MSkill</ClassName>
+		<Value>10</Value>
+		<LingCost>0</LingCost>
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>0</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>0</SingTime>
+		<CD>0</CD>
+		<Shape>Missile</Shape>
+		<Radius>15</Radius>
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>14</MissileEffect>
+		<BombEffect>48</BombEffect>
+		<HitEffect>42</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>20</Speed>
+			<Shake>1</Shake>
+			<BombRadius>3</BombRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Wind">
+		<DisplayName>Cực phong xạ tuyến</DisplayName>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<ClassName>MSkill</ClassName>
+		<Value>10</Value>
+		<LingCost>0</LingCost>
+		<SingAni>SDpugong4</SingAni><!--引导动画-->
+		<CastAni>SDpugong4</CastAni><!--施法动画-->
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>0</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>0</SingTime>
+		<CD>0</CD>
+		<Shape>Missile</Shape>
+		<Radius>15</Radius>
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>29</MissileEffect>
+		<BombEffect>64</BombEffect>
+		<HitEffect>40</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>20</Speed>
+			<Shake>1</Shake>
+			<BombRadius>3</BombRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Thunder">
+		<DisplayName>Cực lôi xạ tuyến</DisplayName>
+		<Icon>res/Sprs/ui/icon_liandan</Icon>
+		<ClassName>MSkill</ClassName>
+		<Value>10</Value>
+		<LingCost>0</LingCost>
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>0</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>0</SingTime>
+		<CD>0</CD>
+		<Shape>Missile</Shape>
+		<Radius>15</Radius>
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>11</MissileEffect><!-- 11 -->
+		<BombEffect>42</BombEffect>
+		<HitEffect>56</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>20</Speed>
+			<Shake>2</Shake>
+			<BombRadius>3</BombRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Water">
+		<DisplayName>Thủy hóa sinh mệnh</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>0</ShowInUI>
+		<SingTime>0</SingTime>
+		<CD>60</CD>
+		<LingCost>0</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>100000</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>300001</MissileEffect><!-- 11 -->
+		<BombEffect>48</BombEffect>
+		<HitEffect>200000</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+				<p1>5</p1>
+				<p2>0</p2>
+				<p3>5</p3>
+				<p4>0</p4>
+				<Speed>30</Speed>
+				<Shake>2</Shake>
+				<BombRadius>3</BombRadius>
+		</Missile>
+	</Skill>
+
+	<Skill Name="Fight_Soul">
+		<DisplayName>Tử linh xạ tuyến</DisplayName>
+		<Icon>Spr/Equip/Skill/Soul.png</Icon>
+		<ClassName>MSkill</ClassName>
+		<Value>10</Value>
+		<LingCost>0</LingCost>
+		<IsTemplate>0</IsTemplate>
+		<NormalAtk>0</NormalAtk>
+		<ShowInUI>1</ShowInUI>
+		<Kind>Damage</Kind>
+		<SingTime>0</SingTime>
+		<CD>1</CD>
+		<Shape>Missile</Shape>
+		<Radius>15</Radius>
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<MissileEffect>23</MissileEffect><!-- 11 -->
+		<BombEffect>60</BombEffect>
+		<HitEffect>81</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>0</p2>
+			<p3>0</p3>
+			<p4>0</p4>
+			<Speed>14</Speed>
+			<Shake>2</Shake>
+			<BombRadius>3</BombRadius>
+		</Missile>
+	</Skill>
+
+</List></FightSkills>

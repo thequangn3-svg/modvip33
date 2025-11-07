@@ -1,0 +1,67 @@
+﻿<Stories><List>	
+
+	<Story Name="Story_CallBoss"  Parent="BaseFillingStory">
+		<DisplayName>Triệu Hoán Hung Thú</DisplayName>
+		<Desc>Triệu hoán khiêu chiến Hồng Hoang Hung Thú, trải nghiệm cực hạn chiến đấu! \n【cần 250 điểm tích phân】</Desc>
+		<Selections>
+			<li>
+				<Display>Triệu Hoán Giao Long</Display>
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 250]]></Condition>
+				<OKResult><![CDATA[
+					local nR = world:RandomInt(200, 400)
+					GameUlt.CallBoss("Boss_Long", nil, nR);
+					me:AddMsg("Giao Long sẽ đột kích sau "..nR.." giây nữa!");
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-250);
+					me:AddMsg("Điểm tích phân bị giảm trừ 250 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_CallBoss");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Triệu Hoán Hung Phượng</Display>
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 250]]></Condition>
+				<OKResult><![CDATA[
+					local nR = world:RandomInt(200, 400)
+					GameUlt.CallBoss("Boss_Feng", nil, nR);
+					me:AddMsg("Hung Phượng sẽ đột kích sau "..nR.." giây nữa!");
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-250);
+					me:AddMsg("Điểm tích phân bị giảm trừ 250 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_CallBoss");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Triệu Hoán Chúc Long</Display>
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 250]]></Condition>
+				<OKResult><![CDATA[
+					local nR = world:RandomInt(200, 400)
+					GameUlt.CallBoss("Boss_Zhulong", nil, nR);
+					me:AddMsg("Chúc Long sẽ đột kích sau "..nR.." giây nữa!");
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-250);
+					me:AddMsg("Điểm tích phân bị giảm trừ 250 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_CallBoss");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Rời đi</Display> 
+				<OKResult>
+					me:AddMsg("[NAME] nghĩ nghĩ lại thấy do dự... quyết định rời đi.");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

@@ -1,0 +1,25 @@
+﻿<Stories><List>	
+
+	<Story Name="Story_Money"  Parent="BaseFillingStory">
+		<DisplayName>Tích Phân Điểm Số</DisplayName>
+		<Desc>【Điểm Tích Phân】 : là đơn vị tiền tệ tiêu chuẩn của Mod. Hầu hết các chức năng dịch vụ của Mod đều cần tiêu hao điểm tích phân để sử dụng. \n【Thu Hoạch Điểm Tích Phân】 : duy nhất thông qua tiếp nhận các nhiệm vụ Khiêu Chiến để thu hoạch điểm tích phân.</Desc>
+		<Selections>
+			<li>
+				<Display>Kiểm Tra</Display>
+				<OKResult><![CDATA[	
+					if world:GetWorldFlag(811) == 0 then
+						world:SetWorldFlag(982,world:GetWorldFlag(982)+200);
+						world:SetWorldFlag(983,world:GetWorldFlag(983)+200);
+						me:AddMsg("Ngươi được tặng một thanh Pháp Trượng 【Tử】, một tàn phá Thạch Kiếm cùng 200 điểm tích phân làm vốn tiêu dùng ban đầu!");
+						me:DropAwardItem("Soul_Sword",1,"",-1,1);
+						me:DropAwardItem("Item_MKStoneSword",1,"",-1,1);
+						world:SetWorldFlag(811,1);
+					end
+					me:AddMsg("Điểm tích phân 【 tổng giá trị 】 : "..world:GetWorldFlag(982).." điểm");
+					me:AddMsg("Điểm tích phân 【 giá trị hiện tại 】 : "..world:GetWorldFlag(983).." điểm");
+				]]></OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

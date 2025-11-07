@@ -1,0 +1,48 @@
+﻿<ModifierDefs><List>
+
+	<Modifier Name="Modifier_KTM_Happy1" Type="Normal">
+		<DisplayName>Cảm thấy phấn khích</DisplayName>
+		<Desc>Tại ngoại vi Mộ kiếm có đại thu hoạch mà cảm thấy phấn khích</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="30"/>
+			<li Name="BaseEmotionAddV" AddV="60"/>
+		</Properties>
+		<Moods>
+			<li>Mood_camthayphankhich</li>
+		</Moods>
+	</Modifier>
+
+	<Modifier Name="Modifier_KTM_Happy2" Type="Normal">
+		<DisplayName>Đứa con số phận</DisplayName>
+		<Desc>Tại hạch tâm Mộ kiếm có đại thu hoạch mà cảm thấy phấn khích</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>3600</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="60"/>
+			<li Name="BaseEmotionAddV" AddV="120"/>
+		</Properties>
+		<Moods>
+			<li>Mood_duaconsophan</li>
+		</Moods>
+	</Modifier>
+
+	<Modifier Name="Modifier_KTM_Sad" Type="Normal">
+		<DisplayName>Đả kích trầm trọng</DisplayName>
+		<Desc>Từ Mộ kiếm hạch tâm nhận lấy trọng thương mà nảy sinh tâm ma</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>3600</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="-60"/>
+			<li Name="BaseEmotionAddV" AddV="-120"/>
+		</Properties>
+		<Moods>
+			<li>Mood_dakichtramtrong</li>
+		</Moods>
+	</Modifier>
+		
+</List></ModifierDefs>

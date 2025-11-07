@@ -1,0 +1,44 @@
+﻿<Stories><List>	
+
+	<Story Name="Story_LHTD"  Parent="BaseFillingStory">
+		<DisplayName>Luân Hồi Thánh Địa</DisplayName>
+		<Desc>Luân hồi thánh địa, thần bí mà cường đại. Tương truyền có thể đi thông tới dòng sông Luân hồi, nghịch chuyển hết thảy quỹ tích sinh mệnh. Nơi đó có một cây đèn dầu, thắp sáng tựa như ngọn hải đăng giúp những linh hồn lưu lạc được chỉ đường dẫn lối! \n【cần 60 điểm tích phân để thắp đèn】</Desc>
+		<Selections>
+			<li>
+				<Display>Kiểm tra Tích phân</Display>
+				<OKResult><![CDATA[
+					me:AddMsg("Điểm tích phân : "..world:GetWorldFlag(983).." điểm");					
+					me:TriggerStory("Story_LHTD");
+				]]></OKResult>
+			</li>
+			<li>
+				<Display>Thắp đèn</Display> 
+				<Tip>Điểm tích phân</Tip>
+				<Condition><![CDATA[world:GetWorldFlag(983) >= 60]]></Condition>
+				<OKResult><![CDATA[
+					local SECRET = {53,76};
+					local rate = world:RandomInt(1,10);
+					world:SetWorldFlag(983,world:GetWorldFlag(983)-60);
+					me:AddMsg("Điểm tích phân bị giảm trừ 60 điểm");
+					me:AddMsg("Điểm tích phân còn lại : "..world:GetWorldFlag(983).." điểm");
+					GameMain:GetMod("LHTD"):LHG_Random();
+					if rate >= 5 then
+						me:AddMsg("[NAME] thông qua Luân hồi thánh địa vậy mà nhìn trộm được một tia thiên cơ, thấy được tương lai một chút sự tình!");
+						GameEventMgr:TriggerEvent(world:RandomInt(SECRET[1],SECRET[2]));
+					end
+				]]></OKResult>
+				<NOResult>
+					me:AddMsg("Không đủ tích phân điểm số, hãy mau tiếp nhận 【nhiệm vụ Khiêu Chiến】 để tăng tích lũy điểm tích phân");
+					me:TriggerStory("Story_LHTD");
+				</NOResult>
+			</li>
+			<li>
+				<Display>Rời đi</Display> 
+				<OKResult>
+					me:AddMsg("[NAME] nghĩ nghĩ lại thấy do dự... quyết định rời đi.");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

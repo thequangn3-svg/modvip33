@@ -1,0 +1,61 @@
+﻿<Stories><List>	
+
+	<Story Name="Story_Fight"  Parent="BaseFillingStory">
+		<DisplayName>Nhiệm Vụ Khiêu Chiến</DisplayName>
+		<Desc>Khiêu chiến các lộ kẻ địch, thu hoạch chiến lợi phẩm cùng tích phân điểm thưởng! \nKhiêu chiến 【bình thường】 : +10 điểm tích phân \nKhiêu chiến 【ác mộng】 : +50 điểm tích phân \nKhiêu chiến 【địa ngục】 : +200 điểm tích phân</Desc>
+		<Selections>
+			<li>
+				<Display>Khiêu chiến 【bình thường】</Display>
+				<OKResult><![CDATA[
+					local nR = world:RandomInt(5,10)
+					for i = 1, nR do
+						me:AddEnemy(world:RandomInt(1,5),world:RandomFloat(0,1));
+					end
+					GameMain:GetMod("_ANIMAL"):AddEnemyInMap()
+					world:SetWorldFlag(982,world:GetWorldFlag(982)+10);
+					world:SetWorldFlag(983,world:GetWorldFlag(983)+10);
+					me:AddMsg("Đã chọn cấp độ Khiêu chiến 【bình thường】");
+					me:AddMsg("Điểm tích phân tăng thêm 10 điểm");
+					me:AddMsg("Điểm tích phân hiện tại : "..world:GetWorldFlag(983).." điểm");
+				]]></OKResult>
+			</li>
+			<li>
+				<Display>Khiêu chiến 【ác mộng】</Display>
+				<OKResult><![CDATA[
+					local nR = world:RandomInt(25,50)
+					for i = 1, nR do
+						me:AddEnemy(world:RandomInt(1,9),world:RandomFloat(0,1));
+					end
+					GameMain:GetMod("_ANIMAL"):AddEnemyInMap()
+					world:SetWorldFlag(982,world:GetWorldFlag(982)+50);
+					world:SetWorldFlag(983,world:GetWorldFlag(983)+50);
+					me:AddMsg("Đã chọn cấp độ Khiêu chiến 【ác mộng】");
+					me:AddMsg("Điểm tích phân tăng thêm 50 điểm");
+					me:AddMsg("Điểm tích phân hiện tại : "..world:GetWorldFlag(983).." điểm");
+				]]></OKResult>
+			</li>
+			<li>
+				<Display>Khiêu chiến 【địa ngục】</Display>
+				<OKResult><![CDATA[
+					local nR = world:RandomInt(50,100)
+					for i = 1, nR do
+						me:AddEnemy(world:RandomInt(1,12),world:RandomFloat(0,1));
+					end
+					GameMain:GetMod("_ANIMAL"):AddEnemyInMap()
+					world:SetWorldFlag(982,world:GetWorldFlag(982)+200);
+					world:SetWorldFlag(983,world:GetWorldFlag(983)+200);
+					me:AddMsg("Đã chọn cấp độ Khiêu chiến 【địa ngục】");
+					me:AddMsg("Điểm tích phân tăng thêm 200 điểm");
+					me:AddMsg("Điểm tích phân hiện tại : "..world:GetWorldFlag(983).." điểm");
+				]]></OKResult>
+			</li>
+			<li>
+				<Display>Rời đi</Display> 
+				<OKResult>
+					me:AddMsg("[NAME] nghĩ nghĩ lại thấy do dự... quyết định rời đi.");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>
